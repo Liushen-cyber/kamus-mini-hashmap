@@ -1,109 +1,92 @@
-<div align="center">
+# Kamus Mini (HashMap)
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · liushen-cyber</sub></p>
-<h1>liushen-cyber</h1>
-<h2>Backend or systems engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+Aplikasi kamus Inggris → Indonesia berbasis GUI Java Swing.
+Tugas mata kuliah Struktur Data, Universitas Muhammadiyah Malang.
 
-<p><a href="https://github.com/liushen-cyber">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/245496336?v=4" width="180" alt="liushen-cyber GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+## Pembuat
+| Nama | NIM |
+|------|-----|
+| Abby Sahal Chumaidy | 202510370110293 |
 
-<h2>What teams can evaluate quickly</h2>
+## Deskripsi
+Kamus Mini adalah program desktop interaktif untuk mencari arti kata dari
+Bahasa Inggris ke Bahasa Indonesia. Data kosakata disimpan di `java.util.HashMap`
+sehingga pencarian kata berlangsung cepat.
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Java</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>1 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>8 contributions · 2 active days</p></td>
-</tr>
-</table>
+## Fitur
+- Mencari terjemahan kata lewat input pada GUI.
+- Menyimpan 110 kosakata dalam `HashMap<String, String>` (key = Inggris, value = Indonesia).
+- Penanganan exception: jika hasil `get(k)` bernilai `null`, tampil peringatan
+  **"Kata tidak ada di kamus"**.
+- Input tidak membedakan huruf besar dan kecil (`Apple` dan `apple` sama).
+- Spasi di awal dan akhir input dihapus otomatis.
+- Pencarian bisa lewat tombol **Terjemahkan** atau tombol **Enter**.
+- Peringatan juga muncul jika kolom kata dibiarkan kosong.
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+## Teknologi
+- Java (JDK 17 atau lebih baru)
+- Java Swing (`javax.swing`, `java.awt`)
+- `java.util.HashMap`
 
-<h2>Proof at a glance</h2>
+## Struktur Proyek
+```
+KamusMINI
+├── src
+│   └── KamusMINI.java
+├── screenshots
+│   ├── tampilan-awal.png
+│   ├── hasil-ditemukan.png
+│   └── hasil-tidak-ditemukan.png
+├── .gitignore
+└── README.md
+```
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## Cara Menjalankan
+1. Pastikan JDK 17 atau lebih baru sudah terpasang (`javac -version`).
+2. Clone repository:
+   ```bash
+   git clone https://github.com/Liushen-cyber/kamus-mini-hashmap.git
+   ```
+3. Masuk ke folder `src`, lalu compile dan jalankan:
+   ```bash
+   cd kamus-mini-hashmap/src
+   javac KamusMINI.java
+   java KamusMINI
+   ```
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="liushen-cyber GitHub proof metrics" />
-</picture>
-</p>
+## Cara Penggunaan
+1. Ketik kata Bahasa Inggris pada kolom **Kata**, misalnya `apple`.
+2. Klik **Terjemahkan** atau tekan **Enter**.
+3. Hasil muncul pada kolom **Terjemahan**.
+4. Jika kata tidak ada di kamus, muncul peringatan.
 
-<h2>Selected work</h2>
+## Screenshot
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&repos=liushen-cyber%2Fkamus-mini-hashmap&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&repos=liushen-cyber%2Fkamus-mini-hashmap&v=recruiter-projects-1&mode=dark" width="100%" alt="liushen-cyber selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Liushen-cyber/kamus-mini-hashmap">kamus-mini-hashmap</a></h3>
-<p>Tugas Struktur Data - Aplikasi GUI Kamus Mini</p>
-<p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Liushen-cyber/kamus-mini-hashmap">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+### Tampilan Awal
+![Tampilan awal](screenshots/tampilan-awal.png)
 
-<table width="100%">
-<tr>
+### Kata Ditemukan
+Contoh: `apple` menghasilkan `apel`.
 
-</tr>
-</table>
+![Hasil ditemukan](screenshots/hasil-ditemukan.png)
 
-<h2>Technical toolkit</h2>
+### Kata Tidak Ditemukan
+Contoh: `komodo` memunculkan peringatan "Kata tidak ada di kamus".
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="liushen-cyber technology stack" />
-</picture>
-</p>
+![Hasil tidak ditemukan](screenshots/hasil-tidak-ditemukan.png)
 
-<table width="100%">
-<tr>
-<td width="100%" align="center"><strong>Java</strong><br /><sub>100% of public code</sub></td>
-</tr>
-</table>
+## Penjelasan Kode
+| Bagian | Fungsi |
+|--------|--------|
+| `kamus` (`HashMap<String, String>`) | Menyimpan pasangan kata Inggris dan artinya. |
+| `isiKamus()` | Mengisi HashMap dengan 110 kosakata saat program dimulai. |
+| `buatTampilan()` | Membuat komponen GUI: judul, kolom input, tombol, dan status. |
+| `terjemahkan()` | Mengambil input, mencari dengan `kamus.get(k)`, lalu menampilkan hasil. |
+| `KataTidakDitemukanException` | Exception khusus yang dilempar jika `get(k)` bernilai `null`. |
+| `TombolBulat` | Class tombol kustom dengan sudut membulat dan efek hover. |
 
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=liushen-cyber&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F245496336%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="liushen-cyber contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/liushen-cyber">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>liushen-cyber · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+## Alur Program
+1. Program dijalankan, `isiKamus()` memuat semua kosakata ke HashMap.
+2. Pengguna mengetik kata, lalu menekan tombol atau Enter.
+3. Kata diubah ke huruf kecil dan dicari dengan `kamus.get(k)`.
+4. Jika ketemu, terjemahan ditampilkan. Jika `null`, exception dilempar dan peringatan muncul.
