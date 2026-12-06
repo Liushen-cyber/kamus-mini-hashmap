@@ -63,17 +63,17 @@ KamusMINI
 ## Screenshot
 
 ### Tampilan Awal
-![Tampilan awal](screenshots/tampilan-awal.png)
+![Tampilan awal](screenshots/tampilan-awal.png.png)
 
 ### Kata Ditemukan
 Contoh: `apple` menghasilkan `apel`.
 
-![Hasil ditemukan](screenshots/hasil-ditemukan.png)
+![Hasil ditemukan](screenshots/hasil-ditemukan.png.png)
 
 ### Kata Tidak Ditemukan
 Contoh: `komodo` memunculkan peringatan "Kata tidak ada di kamus".
 
-![Hasil tidak ditemukan](screenshots/hasil-tidak-ditemukan.png)
+![Hasil tidak ditemukan](screenshots/hasil-tidak-ditemukan.png.png)
 
 ## Penjelasan Kode
 | Bagian | Fungsi |
